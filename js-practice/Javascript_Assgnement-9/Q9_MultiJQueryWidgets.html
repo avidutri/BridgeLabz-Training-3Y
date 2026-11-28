@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q9 - Multi-jQuery Widgets</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>window.jq1 = window.jQuery.noConflict(true);</script>
+    <script src="https://code.jquery.com/jquery-2.2.4.min.js"></script>
+    <script defer src="Q9_MultiJQueryWidgets.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q9</p>
+        <h1>Dashboard Widgets</h1>
+        <p>jQuery 3 drives the carousel and active widget. jQuery 2 handles the notification modal and tooltips.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-labelledby="carousel-title">
+            <h2 id="carousel-title">Carousel <small id="jquery-versions"></small></h2>
+            <p id="carousel-slide" aria-live="polite">Slide 1: Welcome to the dashboard</p>
+            <button id="next-slide" type="button">Next Slide</button>
+        </section>
+        <section class="exercise">
+            <h2>Widgets <button id="open-modal" type="button">Show Notification</button></h2>
+            <ul class="widget-list">
+                <li class="widget" title="Summary of recent activity"><h3>Activity Summary</h3><p>12 updates this week.</p></li>
+                <li class="widget" title="Review your upcoming tasks"><h3>Task Overview</h3><p>4 tasks due soon.</p></li>
+                <li class="widget" title="See the latest community messages"><h3>Community Feed</h3><p>3 new messages.</p></li>
+                <li class="widget" title="Track your recent progress"><h3>Progress Tracker</h3><p>Course progress: 72%.</p></li>
+                <li class="widget" title="Check recent reports and insights"><h3>Reports</h3><p>2 reports are ready.</p></li>
+            </ul>
+        </section>
+        <div id="notification-modal" class="modal-backdrop" hidden>
+            <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+                <h2 id="modal-title">Dashboard Notification</h2>
+                <p>Your dashboard is up to date. You have three new items to review.</p>
+                <button id="close-modal" type="button">Close</button>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

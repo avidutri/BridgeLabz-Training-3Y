@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q1 - Welcome Page Greeting</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="Q1_WelcomePageGreeting.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q1</p>
+        <h1>Welcome</h1>
+        <p>A personalized greeting that changes with the time of day.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-labelledby="welcome-title">
+            <h2 id="welcome-title">Your welcome message</h2>
+            <button id="greeting" class="greeting" type="button" aria-live="polite"></button>
+            <p id="welcome-message">We are glad you are here. Explore, learn, and enjoy your visit.</p>
+            <div class="button-row">
+                <button id="change-greeting" type="button">Change Greeting</button>
+                <button id="toggle-welcome" type="button" aria-expanded="true">Hide Welcome Message</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

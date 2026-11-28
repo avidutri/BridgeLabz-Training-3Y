@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q6 - Event Subscription Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="Q6_EventSubscriptionPanel.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q6</p>
+        <h1>Event Subscriptions</h1>
+        <p>Enable notifications, choose topics, or add a new topic to the list.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-labelledby="subscription-title">
+            <h2 id="subscription-title">Manage your topics</h2>
+            <div class="button-row">
+                <button id="subscribe-all" type="button">Enable Notifications</button>
+                <button id="unsubscribe-all" type="button" class="button-secondary">Disable Notifications</button>
+            </div>
+            <form id="topic-form" class="inline-form">
+                <label for="topic-input">New topic</label>
+                <input id="topic-input" type="text" required placeholder="e.g. Community news">
+                <button type="submit">Add Topic</button>
+            </form>
+            <p id="subscription-status" class="status-message" aria-live="polite"></p>
+            <ul id="topic-list" class="topic-list">
+                <li class="topic"><span>Product updates</span> <strong class="topic-state">Not subscribed</strong> <button class="topic-toggle" type="button">Subscribe</button> <button class="remove-topic" type="button">Remove</button></li>
+                <li class="topic"><span>Events and workshops</span> <strong class="topic-state">Not subscribed</strong> <button class="topic-toggle" type="button">Subscribe</button> <button class="remove-topic" type="button">Remove</button></li>
+                <li class="topic"><span>Weekly tips</span> <strong class="topic-state">Not subscribed</strong> <button class="topic-toggle" type="button">Subscribe</button> <button class="remove-topic" type="button">Remove</button></li>
+                <li class="topic"><span>Community news</span> <strong class="topic-state">Not subscribed</strong> <button class="topic-toggle" type="button">Subscribe</button> <button class="remove-topic" type="button">Remove</button></li>
+                <li class="topic"><span>Special offers</span> <strong class="topic-state">Not subscribed</strong> <button class="topic-toggle" type="button">Subscribe</button> <button class="remove-topic" type="button">Remove</button></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

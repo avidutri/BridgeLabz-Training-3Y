@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q10 - Registration Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="Q10_RegistrationFormValidation.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q10</p>
+        <h1>Create an Account</h1>
+        <p>Complete all fields. Email addresses already in use are listed below the form.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-labelledby="registration-title">
+            <h2 id="registration-title">Registration</h2>
+            <form id="registration-form" novalidate>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
+                    <p id="name-error" class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+                    <p id="email-error" class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                    <label for="password">Password (at least 8 characters)</label>
+                    <input id="password" name="password" type="password" autocomplete="new-password" aria-describedby="password-error">
+                    <p id="password-error" class="field-error" aria-live="polite"></p>
+                </div>
+                <button type="submit">Register</button>
+            </form>
+            <p id="registration-success" class="success-message" role="status"></p>
+            <aside aria-label="Sample email addresses already registered">
+                <h3>Already registered sample emails</h3>
+                <ul>
+                    <li>alex@example.com</li>
+                    <li>samira@example.com</li>
+                    <li>jordan@example.com</li>
+                    <li>morgan@example.com</li>
+                    <li>taylor@example.com</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+</body>
+</html>

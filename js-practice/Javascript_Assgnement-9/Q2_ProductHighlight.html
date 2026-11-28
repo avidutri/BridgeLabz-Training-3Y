@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q2 - Product Highlight</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="Q2_ProductHighlight.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q2</p>
+        <h1>Featured Products</h1>
+        <p>Click a card to highlight it, hover for details, or choose a favorite.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-labelledby="products-title">
+            <h2 id="products-title">Shop the collection</h2>
+            <div class="product-grid">
+                <article class="product-card" data-stock="8" data-discount="true">
+                    <h3>Canvas Backpack</h3><p>$48.00 <strong>15% off</strong></p>
+                    <p class="details">Water-resistant canvas with a padded laptop sleeve.</p>
+                    <button class="favorite" type="button" aria-pressed="false">♡ Favorite</button>
+                </article>
+                <article class="product-card" data-stock="0" data-discount="false">
+                    <h3>Travel Mug</h3><p>$18.00</p>
+                    <p class="details">Insulated stainless steel, keeps drinks hot for hours.</p>
+                    <button class="favorite" type="button" aria-pressed="false">♡ Favorite</button>
+                </article>
+                <article class="product-card" data-stock="12" data-discount="false">
+                    <h3>Desk Organizer</h3><p>$22.00</p>
+                    <p class="details">A compact organizer made from recycled wood.</p>
+                    <button class="favorite" type="button" aria-pressed="false">♡ Favorite</button>
+                </article>
+                <article class="product-card" data-stock="4" data-discount="true">
+                    <h3>Wireless Headphones</h3><p>$64.00 <strong>20% off</strong></p>
+                    <p class="details">Comfort-fit headphones with 30-hour battery life.</p>
+                    <button class="favorite" type="button" aria-pressed="false">♡ Favorite</button>
+                </article>
+                <article class="product-card" data-stock="6" data-discount="false">
+                    <h3>Reading Lamp</h3><p>$31.00</p>
+                    <p class="details">Adjustable LED lamp with three brightness levels.</p>
+                    <button class="favorite" type="button" aria-pressed="false">♡ Favorite</button>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

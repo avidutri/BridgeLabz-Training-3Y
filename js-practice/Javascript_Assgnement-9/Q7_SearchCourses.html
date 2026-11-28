@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q7 - Search Courses</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="Q7_SearchCourses.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q7</p>
+        <h1>Search Courses</h1>
+        <p>Search in real time to find a course by name or topic.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-labelledby="courses-title">
+            <h2 id="courses-title">Course catalogue</h2>
+            <label for="course-search">Search courses</label>
+            <div class="inline-form">
+                <input id="course-search" type="search" placeholder="Try JavaScript or design">
+                <button id="clear-search" type="button">Clear Search</button>
+            </div>
+            <p id="course-count" aria-live="polite"></p>
+            <ul id="course-list" class="course-list">
+                <li class="course"><h3 class="course-title">JavaScript Foundations</h3><p>Learn variables, functions, arrays, and modern syntax.</p></li>
+                <li class="course"><h3 class="course-title">Accessible Web Design</h3><p>Build inclusive pages with semantic HTML and accessibility practices.</p></li>
+                <li class="course"><h3 class="course-title">Data Analysis with Python</h3><p>Explore data cleaning, analysis, and visualization workflows.</p></li>
+                <li class="course"><h3 class="course-title">Responsive CSS Layouts</h3><p>Create flexible layouts with Grid, Flexbox, and media queries.</p></li>
+                <li class="course"><h3 class="course-title">Design Systems in Practice</h3><p>Develop reusable components and a consistent design language.</p></li>
+                <li class="course"><h3 class="course-title">Practical jQuery</h3><p>Use events, selectors, and effects to enhance existing websites.</p></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>

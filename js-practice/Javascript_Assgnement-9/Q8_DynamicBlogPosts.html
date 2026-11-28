@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q8 - Dynamic Blog Posts</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="Q8_DynamicBlogPosts.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q8</p>
+        <h1>Blog Post Manager</h1>
+        <p>Add, feature, remove, tag, or highlight posts in this sample admin panel.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-label="Blog management actions">
+            <div class="button-row">
+                <button id="add-post" type="button">Add New Post</button>
+                <button id="prepend-post" type="button">Prepend Featured Post</button>
+                <button id="remove-last" type="button">Remove Last Post</button>
+            </div>
+            <div class="inline-form">
+                <label for="tag-input">Tag text</label>
+                <input id="tag-input" type="text" value="Editor's pick">
+                <label for="keyword-input">Highlight keyword</label>
+                <input id="keyword-input" type="search" placeholder="e.g. design">
+                <button id="highlight-keyword" type="button">Highlight Posts</button>
+            </div>
+        </section>
+        <section id="post-list" aria-label="Blog posts">
+            <article class="post"><h2 class="post-title">Designing for everyday focus</h2><p>Simple design choices can make digital work calmer and easier to follow.</p><button class="tag-before" type="button">Add tag before title</button> <button class="tag-after" type="button">Add tag after title</button></article>
+            <article class="post"><h2 class="post-title">A practical guide to web accessibility</h2><p>Accessibility improves the experience for everyone who visits a website.</p><button class="tag-before" type="button">Add tag before title</button> <button class="tag-after" type="button">Add tag after title</button></article>
+            <article class="post"><h2 class="post-title">Building a sustainable reading habit</h2><p>Small, consistent routines can help make reading part of a busy week.</p><button class="tag-before" type="button">Add tag before title</button> <button class="tag-after" type="button">Add tag after title</button></article>
+            <article class="post"><h2 class="post-title">Meet the community makers</h2><p>Local creators share ideas, learn together, and build useful projects.</p><button class="tag-before" type="button">Add tag before title</button> <button class="tag-after" type="button">Add tag after title</button></article>
+            <article class="post"><h2 class="post-title">The future of thoughtful design</h2><p>Good design balances visual clarity with the needs of real people.</p><button class="tag-before" type="button">Add tag before title</button> <button class="tag-after" type="button">Add tag after title</button></article>
+        </section>
+    </main>
+</body>
+</html>

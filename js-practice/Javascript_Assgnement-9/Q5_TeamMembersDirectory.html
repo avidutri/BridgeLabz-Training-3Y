@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Q5 - Team Members Directory</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="Q5_TeamMembersDirectory.js"></script>
+</head>
+<body>
+    <header class="page-header">
+        <p class="eyebrow">Assignment 9 - Q5</p>
+        <h1>Team Directory</h1>
+        <p>Click a manager to highlight direct reports, or hover on a name to see contact information.</p>
+    </header>
+    <main>
+        <section class="exercise" aria-label="Team directory controls">
+            <button id="random-employee" type="button">Select a Random Employee</button>
+        </section>
+        <section class="department">
+            <h2><button class="department-title" type="button">Engineering Department</button></h2>
+            <button class="collapse-team" type="button" aria-expanded="true">Collapse / Expand Team</button>
+            <ul class="team-list">
+                <li class="member manager"><button type="button" class="member-name">Maya Chen - Engineering Manager</button><p class="contact">maya.chen@example.com</p></li>
+                <li class="member report"><button type="button" class="member-name">Liam Patel - Frontend Engineer</button><p class="contact">liam.patel@example.com</p></li>
+                <li class="member report"><button type="button" class="member-name">Noah Kim - Backend Engineer</button><p class="contact">noah.kim@example.com</p></li>
+                <li class="member report"><button type="button" class="member-name">Ava Brooks - QA Engineer</button><p class="contact">ava.brooks@example.com</p></li>
+            </ul>
+        </section>
+        <section class="department">
+            <h2><button class="department-title" type="button">Design Department</button></h2>
+            <button class="collapse-team" type="button" aria-expanded="true">Collapse / Expand Team</button>
+            <ul class="team-list">
+                <li class="member manager"><button type="button" class="member-name">Elena Garcia - Design Manager</button><p class="contact">elena.garcia@example.com</p></li>
+                <li class="member report"><button type="button" class="member-name">Sofia Wright - Product Designer</button><p class="contact">sofia.wright@example.com</p></li>
+                <li class="member report"><button type="button" class="member-name">Ethan Reed - UX Researcher</button><p class="contact">ethan.reed@example.com</p></li>
+                <li class="member report"><button type="button" class="member-name">Isla Moore - Visual Designer</button><p class="contact">isla.moore@example.com</p></li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
