@@ -1,0 +1,10 @@
+{
+  "products": [
+    { "id": 1, "name": "Canvas Backpack", "price": 48, "image": "https://placehold.co/480x300/e5eee8/245c49?text=Canvas+Backpack" },
+    { "id": 2, "name": "Ceramic Travel Mug", "price": 18, "image": "https://placehold.co/480x300/f4e8d8/60462d?text=Travel+Mug" },
+    { "id": 3, "name": "Wireless Headphones", "price": 64, "image": "https://placehold.co/480x300/e5e8f4/35436b?text=Headphones" },
+    { "id": 4, "name": "Desk Organizer", "price": 22, "image": "https://placehold.co/480x300/eee7dc/61503d?text=Desk+Organizer" },
+    { "id": 5, "name": "Reading Lamp", "price": 31, "image": "https://placehold.co/480x300/f3eddc/685626?text=Reading+Lamp" },
+    { "id": 6, "name": "Reusable Water Bottle", "price": 25, "image": "https://placehold.co/480x300/dfeef1/2b5961?text=Water+Bottle" }
+  ]
+}

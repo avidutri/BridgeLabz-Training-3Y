@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    { "id": 1, "title": "Review project brief", "priority": "high", "completed": false },
+    { "id": 2, "title": "Prepare weekly report", "priority": "medium", "completed": false },
+    { "id": 3, "title": "Organize reference notes", "priority": "low", "completed": true },
+    { "id": 4, "title": "Send design feedback", "priority": "medium", "completed": true },
+    { "id": 5, "title": "Fix checkout validation", "priority": "high", "completed": false },
+    { "id": 6, "title": "Archive old documents", "priority": "low", "completed": false },
+    { "id": 7, "title": "Schedule team review", "priority": "medium", "completed": false },
+    { "id": 8, "title": "Update release notes", "priority": "high", "completed": true }
+  ]
+}

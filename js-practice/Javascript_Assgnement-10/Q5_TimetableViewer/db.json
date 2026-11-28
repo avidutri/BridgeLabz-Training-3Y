@@ -1,0 +1,14 @@
+{
+  "timetable": [
+    { "id": 1, "day": "Monday", "subject": "Mathematics", "faculty": "Dr. Rao", "time": "09:00 - 10:00" },
+    { "id": 2, "day": "Monday", "subject": "Physics", "faculty": "Prof. Singh", "time": "10:15 - 11:15" },
+    { "id": 3, "day": "Tuesday", "subject": "Programming", "faculty": "Ms. Iyer", "time": "09:00 - 10:30" },
+    { "id": 4, "day": "Tuesday", "subject": "Communication Skills", "faculty": "Mr. Das", "time": "11:00 - 12:00" },
+    { "id": 5, "day": "Wednesday", "subject": "Chemistry", "faculty": "Dr. Khan", "time": "09:00 - 10:00" },
+    { "id": 6, "day": "Wednesday", "subject": "Data Structures", "faculty": "Ms. Iyer", "time": "10:15 - 11:45" },
+    { "id": 7, "day": "Thursday", "subject": "Database Systems", "faculty": "Mr. Mehta", "time": "09:30 - 11:00" },
+    { "id": 8, "day": "Thursday", "subject": "Mathematics", "faculty": "Dr. Rao", "time": "11:15 - 12:15" },
+    { "id": 9, "day": "Friday", "subject": "Web Development", "faculty": "Ms. Patel", "time": "09:00 - 10:30" },
+    { "id": 10, "day": "Friday", "subject": "Physics Lab", "faculty": "Prof. Singh", "time": "11:00 - 13:00" }
+  ]
+}

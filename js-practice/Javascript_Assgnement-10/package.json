@@ -1,0 +1,17 @@
+{
+  "name": "javascript-assignment-10",
+  "private": true,
+  "scripts": {
+    "serve:q1": "json-server --watch Q1_LiveSearch/db.json --port 3001",
+    "serve:q2": "json-server --watch Q2_EmployeeDashboard/db.json --port 3002",
+    "serve:q3": "json-server --watch Q3_TaskManager/db.json --port 3003",
+    "serve:q4": "json-server --watch Q4_MultiApiDashboard/db.json --port 3004",
+    "serve:q5": "json-server --watch Q5_TimetableViewer/db.json --port 3005",
+    "serve:q6": "json-server --watch Q6_UserRegistration/db.json --port 3006",
+    "start": "concurrently -k -n q1,q2,q3,q4,q5,q6 \"npm:serve:q1\" \"npm:serve:q2\" \"npm:serve:q3\" \"npm:serve:q4\" \"npm:serve:q5\" \"npm:serve:q6\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "json-server": "^0.17.4"
+  }
+}

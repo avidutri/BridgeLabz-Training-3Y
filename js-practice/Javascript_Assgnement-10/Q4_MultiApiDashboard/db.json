@@ -1,0 +1,25 @@
+{
+  "users": [
+    { "id": 1, "name": "Aarav Shah", "email": "aarav@example.com" },
+    { "id": 2, "name": "Diya Patel", "email": "diya@example.com" },
+    { "id": 3, "name": "Kabir Mehta", "email": "kabir@example.com" },
+    { "id": 4, "name": "Mira Rao", "email": "mira@example.com" },
+    { "id": 5, "name": "Rohan Das", "email": "rohan@example.com" }
+  ],
+  "orders": [
+    { "id": 101, "userId": 1, "total": 42.5, "status": "shipped" },
+    { "id": 102, "userId": 2, "total": 18, "status": "processing" },
+    { "id": 103, "userId": 3, "total": 76.25, "status": "delivered" },
+    { "id": 104, "userId": 4, "total": 29.99, "status": "shipped" },
+    { "id": 105, "userId": 5, "total": 54, "status": "processing" },
+    { "id": 106, "userId": 1, "total": 12, "status": "delivered" }
+  ],
+  "products": [
+    { "id": 201, "name": "Notebook", "price": 6, "stock": 40 },
+    { "id": 202, "name": "Desk Lamp", "price": 32, "stock": 12 },
+    { "id": 203, "name": "Water Bottle", "price": 19, "stock": 25 },
+    { "id": 204, "name": "Wireless Mouse", "price": 28, "stock": 18 },
+    { "id": 205, "name": "Travel Mug", "price": 15, "stock": 30 },
+    { "id": 206, "name": "Canvas Bag", "price": 24, "stock": 9 }
+  ]
+}
