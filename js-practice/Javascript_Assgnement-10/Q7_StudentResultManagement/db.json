@@ -1,0 +1,8 @@
+{
+  "students": [
+    { "id": "ST-2401", "name": "Aarav Sharma", "section": "A", "marks": 92, "grade": "A+" },
+    { "id": "ST-2402", "name": "Maya Patel", "section": "B", "marks": 84, "grade": "A" },
+    { "id": "ST-2403", "name": "Kabir Mehta", "section": "A", "marks": 76, "grade": "B+" },
+    { "id": "ST-2404", "name": "Anaya Reddy", "section": "C", "marks": 68, "grade": "B" }
+  ]
+}

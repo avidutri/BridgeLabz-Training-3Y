@@ -1,0 +1,22 @@
+{
+  "name": "student-result-management",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "serve": "json-server --watch db.json --port 3007",
+    "start": "concurrently -k -n api,web \"npm:serve\" \"npm:dev\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "^5.4.11",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "json-server": "^0.17.4"
+  }
+}
